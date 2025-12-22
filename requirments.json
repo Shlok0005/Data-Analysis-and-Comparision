@@ -1,0 +1,48 @@
+{
+  "project_name": "Strategic Data Analysis Dashboard",
+  "description": "Interactive Year-over-Year analysis dashboard using Streamlit and Python.",
+  "environment": {
+    "language": "Python",
+    "recommended_version": "3.8 or higher"
+  },
+  "dependencies": [
+    {
+      "library": "streamlit",
+      "purpose": "Creates the interactive web dashboard interface."
+    },
+    {
+      "library": "pandas",
+      "purpose": "Handles data loading, cleaning, and date manipulation."
+    },
+    {
+      "library": "matplotlib",
+      "purpose": "Core plotting library for creating charts."
+    },
+    {
+      "library": "seaborn",
+      "purpose": "Advanced statistical data visualization (used for heatmaps)."
+    },
+    {
+      "library": "statsmodels",
+      "purpose": "Performs the Holt-Winters forecasting and seasonality decomposition."
+    },
+    {
+      "library": "openpyxl",
+      "purpose": "Required engine if you ever switch from CSV to Excel (.xlsx) files."
+    }
+  ],
+  "execution_guide": {
+    "step_1_installation": {
+      "command": "pip install streamlit pandas matplotlib seaborn statsmodels openpyxl",
+      "description": "Run this in your VS Code terminal to install all required libraries at once."
+    },
+    "step_2_running": {
+      "command": "streamlit run analysis.py",
+      "description": "Executes the dashboard. This will open a new tab in your default web browser."
+    },
+    "alternative_run_command": {
+      "command": "python -m streamlit run analysis.py",
+      "description": "Use this command if the standard 'streamlit run' gives a 'command not found' error."
+    }
+  }
+}
